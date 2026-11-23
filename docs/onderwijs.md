@@ -129,8 +129,7 @@ Je kan AI wel gebruiken als sparring partner, als extra docent.
 
 In Semester 2 kan je af en toe AI nodig hebben, bijvoorbeeld voor server-side logica die normaliter door een software developer zal worden gecodeerd, zorg er dan voor dat je je _prompt_ als bron in de comments opneemt. 
 
-In Semester 3 ga je leren hoe AI verantwoord in te zetten. 
-
+In het bedrijfsleven speelt AI een steeds belangrijkere rol. In Semester 3 ga je leren hoe AI verantwoord in te zetten, zodat je goed voorbereid bent op je stage en daarna.
 
 
 ## Studentbegeleiding
